@@ -1,6 +1,9 @@
 # Spam-Detection
 Built an NLP-based spam classification model using machine learning algorithms and TF-IDF features. The system effectively identifies spam messages and performs well on unseen data.
 
+## Dataset used
+- <a href="https://github.com/bharathaigeneralist-droid/Spam-Detection/blob/main/spam.csv">Data</a>
+
 ## 1. Key Features
 - End-to-end text classification pipeline (input → preprocessing → prediction)
 - Text preprocessing:
